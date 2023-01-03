@@ -1,6 +1,6 @@
 Hello and welcome to the Data-Rep-Project Wiki!
 
-In order to start the project, we first open a cmd window in the source directory of the project, and then we run the command Npm start. If you are using VS Code, then in the backend folder open a terminal from which you can run the command node./server.js in order to start the server.
+In order to start the project, we first open a cmd window in the source directory of the project, and then we run the command `Npm start`. If you are using VS Code, then in the backend folder open a terminal from which you can run the command `node ./server.js` in order to start the server.
 
 You will then be brought to the home page of the app where you are presented with a selection of games that you may add to the cart. After adding a game to the cart, you can navigate to the checkout icon, which is the far right icon in the nav bar, and your selected game will appear there. You can then checkout out the selected game.
 
